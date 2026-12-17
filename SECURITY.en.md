@@ -35,7 +35,6 @@ you.
   `X-Content-Type-Options`, `Referrer-Policy`); API container running without
   root privileges.
 - Formula neutralisation in the CSV export.
-- Dependencies monitored by Dependabot.
 
 ## Known limitations
 

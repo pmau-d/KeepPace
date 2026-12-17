@@ -37,7 +37,6 @@ accord, en vous créditant.
   `X-Content-Type-Options`, `Referrer-Policy`) ; conteneur d'API exécuté sans
   privilèges root.
 - Neutralisation des formules dans l'export CSV.
-- Dépendances surveillées par Dependabot.
 
 ## Limites connues
 
